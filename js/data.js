@@ -15,6 +15,18 @@ export const profile = {
 
 export const cases = [
   {
+    slug: "finance-connect",
+    summaryLabel: "Finance Connect · Concevoir un espace de suivi comptable et fiscal",
+    tools: ["Next.js", "TypeScript", "ASP.NET Core"],
+    text: "Je conçois Finance Connect, une plateforme en développement pour les particuliers, les travailleurs autonomes et les professionnels de la comptabilité et de la fiscalité au Canada. Je travaille sur un dossier partagé où le client peut savoir quelles pièces fournir et où le professionnel peut suivre les éléments à valider.",
+    demoTitle: "Parcours en cours de conception",
+    steps: [
+      "Un travailleur autonome ouvre son dossier et reçoit une liste de pièces adaptée à sa situation.",
+      "Il dépose une facture. Le professionnel examine la pièce et valide l’écriture comptable proposée ou demande une correction.",
+      "Le client consulte l’état de son dossier et voit les documents qui restent à transmettre."
+    ]
+  },
+  {
     slug: "solydd",
     summaryLabel: "Solydd · Suivre les accès aux données",
     tools: ["SQL Server", "SharePoint", "Microsoft Fabric", "Power BI", "Entra ID", "KQL"],
