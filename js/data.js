@@ -51,7 +51,7 @@ HAVING SUM(e.montant) <> r.total;`
     slug: "frequentis",
     summaryLabel: "Frequentis · Reprendre un flux interrompu",
     tools: [],
-    text: "J’ai configuré des alertes, mis en œuvre des sauvegardes et participé à la résolution d’incidents d’infrastructure en soutien de niveaux 2 et 3.",
+    text: "J’ai configuré le routage et les règles de filtrage du VPN site à site entre le réseau local et Azure pour autoriser uniquement les flux nécessaires aux applications. En soutien de niveaux 2 et 3, j’ai croisé les tests de connectivité LAN/WAN avec les journaux de connexion de Microsoft Entra ID pour distinguer les pannes réseau des échecs d’authentification à Teams. J’ai mis en œuvre des stratégies de sauvegarde et des plans de reprise après sinistre pour restaurer les données et reprendre les traitements.",
     demoTitle: "Scénario illustratif",
     steps: [
       "Une alerte indique que le chargement attendu à 8 h est absent.",
@@ -114,9 +114,9 @@ export const parcours = [
     text: "Spécialiste en ingénierie des données. Qualité des données financières, réconciliation pour le SOC et traçabilité des transformations."
   },
   {
-    when: "Janv. – août 2020 · Gatineau",
+    when: "Janvier 2020 – août 2020 · Gatineau, Québec",
     title: "Frequentis",
-    text: "Stagiaire en administration infonuagique. Provisionnement automatisé, surveillance des traitements et reprise après sinistre."
+    text: "Stagiaire en administration infonuagique | Protection des données et surveillance des flux. Configuration du routage et du filtrage entre le réseau local (LAN) et Azure via un VPN site à site sur le WAN. Diagnostic des incidents d’accès à Microsoft Teams en soutien de niveaux 2 et 3. Mise en œuvre de stratégies de sauvegarde et de plans de reprise après sinistre."
   },
   {
     when: "Janv. 2016 – sept. 2018 · Genève",
