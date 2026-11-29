@@ -168,8 +168,8 @@ export const parcours = [
     "title": "Desjardins",
     "text": "Stagiaire analyste-développeur",
     "points": [
-      "Chez Desjardins, j’ai contribué au développement de microservices en Java avec Spring Boot. C’est en travaillant sur ces services que j’ai commencé à m’intéresser à la façon dont les données circulent entre les applications.",
-      "J’ai ensuite poursuivi mon parcours chez Desjardins en ingénierie des données, où j’ai automatisé des contrôles pour repérer les écarts entre les données d’origine et les résultats des traitements."
+      "Durant mon stage chez Desjardins, j’ai contribué au développement de microservices en Java avec Spring Boot. Ce travail a éveillé mon intérêt pour la façon dont les applications échangent et traitent les données.",
+      "Après mon stage, j’ai rejoint l’équipe d’ingénierie des données chez Desjardins. J’y ai automatisé des contrôles de qualité pour comparer les données sources aux données transformées et repérer les écarts avant la mise en production."
     ]
   },
   {
