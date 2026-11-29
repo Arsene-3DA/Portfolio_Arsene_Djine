@@ -111,29 +111,86 @@ export const projects = [
 
 export const parcours = [
   {
-    when: "Oct. 2024 – aujourd’hui · Gatineau",
-    title: "Centre de services scolaire au Cœur-des-Vallées",
-    text: "Suppléant au primaire et au secondaire. J’enseigne notamment les mathématiques et l’informatique. Expliquer une intégrale ou un algorithme m’a appris à partir des questions de mon interlocuteur."
+    "when": "Nov. 2024 – aujourd’hui · La Vallée-de-la-Gatineau, Québec · Sur site · Indépendant",
+    "title": "Centre de services scolaire au Cœur-des-Vallées",
+    "text": "Enseignant suppléant au primaire et au secondaire",
+    "points": [
+      "Lors d’un remplacement, je m’appuie sur la planification de l’enseignant titulaire et je l’adapte au rythme du groupe. En fin de période, je lui transmets ce qui a été réalisé et les points à reprendre.",
+      "Pour expliquer une intégrale, je commence par l’aire sous une courbe, puis je guide les élèves vers le calcul et la vérification du résultat.",
+      "Pour expliquer un algorithme de tri, je propose aux élèves de classer une courte liste à la main. Ils prédisent quel élément va changer de place, puis comparent leur raisonnement à ce que fait le programme."
+    ]
   },
   {
-    when: "Nov. 2024 – janv. 2026 · Montréal",
-    title: "Solydd",
-    text: "Spécialiste en ingénierie de données sur Microsoft Fabric et Azure. Migration ETL vers ELT, automatisation des déploiements et documentation des dépendances."
+    "when": "Nov. 2023 – janv. 2026 · Montréal · À distance · Freelance",
+    "title": "Solydd",
+    "text": "Spécialiste en ingénierie de données | Microsoft Fabric et Azure",
+    "points": [],
+    "groups": [
+      [
+        "Automatisation du suivi RH avec Microsoft 365",
+        [
+          "Ma contribution a été de relier SharePoint, Power Automate et Outlook. Lorsqu’un employé soumettait une demande, le responsable recevait une notification pour l’approuver. L’équipe RH pouvait voir les demandes en attente dans SharePoint.",
+          "Avec l’équipe RH, j’ai contribué à l’application de saisie du temps des employés sur site et créé les tableaux de bord Power BI pour suivre les heures déclarées et les demandes.",
+          "Sur les sites SharePoint que j’ai configurés, les vues étaient adaptées au travail de chaque équipe. Les groupes Microsoft Entra ID limitaient les accès selon les responsabilités."
+        ]
+      ],
+      [
+        "Modernisation et sécurité des données avec Microsoft Fabric",
+        [
+          "Nous avons ramené le traitement quotidien d’environ cinq heures à une heure. Les données de SQL Server et de SharePoint étaient réunies dans un lakehouse Microsoft Fabric, puis transformées pour alimenter Power BI.",
+          "Mon rôle couvrait la mise en production des pipelines et des notebooks Spark ainsi que l’automatisation du déploiement de l’infrastructure. La documentation des dépendances aidait l’équipe à identifier les traitements à vérifier après une modification.",
+          "J’analysais les journaux d’accès avec KQL dans Azure Log Analytics et j’examinais les alertes de Microsoft Defender pour repérer les activités suspectes."
+        ]
+      ]
+    ],
+    "media": [
+      "architecture-m365-fabric",
+      "Architecture Microsoft 365 et Fabric — vue illustrative"
+    ]
   },
   {
-    when: "Sept. 2020 – mai 2023 · Montréal",
-    title: "Desjardins",
-    text: "Spécialiste en ingénierie des données. Qualité des données financières, réconciliation pour le SOC et traçabilité des transformations."
+    "when": "Juin 2020 – mai 2023 · Montréal · À distance · CDD à temps plein",
+    "title": "Desjardins",
+    "text": "Spécialiste en ingénierie des données | Sécurité, qualité et traçabilité des données financières",
+    "points": [
+      "Chez Desjardins, j’ai automatisé les contrôles de qualité des pipelines de données financières pour que l’équipe puisse repérer les anomalies avant la mise en production.",
+      "Pour vérifier la fiabilité des données utilisées par le centre des opérations de sécurité (SOC), je comparais les données d’origine aux résultats des transformations afin de cibler le traitement à examiner.",
+      "J’ai défini les règles de traitement et documenté le parcours des données, de la source à la destination, pour expliquer les résultats lors d’un audit financier."
+    ],
+    "media": [
+      "controle-qualite-sql",
+      "Contrôle qualité en SQL — démonstration personnelle sur un lot fictif de 1 000 événements, dont 998 acceptés et 2 rejets justifiés."
+    ],
+    "github": true
   },
   {
-    when: "Janvier 2020 – août 2020 · Gatineau, Québec",
-    title: "Frequentis",
-    text: "Stagiaire en administration infonuagique | Protection des données et surveillance des flux. Configuration du routage et du filtrage entre le réseau local (LAN) et Azure via un VPN site à site sur le WAN. Diagnostic des incidents d’accès à Microsoft Teams en soutien de niveaux 2 et 3. Mise en œuvre de stratégies de sauvegarde et de plans de reprise après sinistre."
+    "when": "Janv. – mai 2020 · Montréal, Québec · À distance · Stage",
+    "title": "Desjardins",
+    "text": "Stagiaire analyste-développeur",
+    "points": [
+      "Chez Desjardins, j’ai contribué au développement de microservices en Java avec Spring Boot. C’est en travaillant sur ces services que j’ai commencé à m’intéresser à la façon dont les données circulent entre les applications.",
+      "J’ai ensuite poursuivi mon parcours chez Desjardins en ingénierie des données, où j’ai automatisé des contrôles pour repérer les écarts entre les données d’origine et les résultats des traitements."
+    ]
   },
   {
-    when: "Janv. 2016 – sept. 2018 · Genève",
-    title: "Secrets de Data",
-    text: "Développeur d’applications C# et .NET. Formulaires, contrôles de saisie, requêtes SQL et validation des correctifs."
+    "when": "Janv. – août 2019 · Gatineau · Sur site · Stage",
+    "title": "Frequentis",
+    "text": "Stagiaire en administration infonuagique",
+    "points": [
+      "Mon rôle était de sécuriser les échanges dont dépendaient les traitements automatisés. J’ai configuré le routage du VPN entre le réseau local et Azure, puis limité les connexions de chaque application aux destinations et aux ports nécessaires.",
+      "J’ai contribué aux sauvegardes et au plan de reprise après sinistre pour permettre à l’équipe de restaurer les données et de relancer un traitement à partir d’un état connu.",
+      "En soutien de niveaux 2 et 3, je croisais les tests réseau avec les journaux de connexion de Microsoft Entra ID pour localiser les problèmes d’accès à Teams et orienter la correction."
+    ]
+  },
+  {
+    "when": "Janv. 2015 – sept. 2018 · Suisse · À distance · CDD à temps plein",
+    "title": "Secrets de Data",
+    "text": "Développeur d’applications web",
+    "points": [
+      "Au sein de l’équipe de développement, je concevais et maintenais des formulaires web en C# avec .NET. Les règles de gestion permettaient aux utilisateurs de corriger les erreurs avant l’enregistrement.",
+      "J’écrivais les requêtes SQL permettant de retrouver une information, de la modifier à l’écran et d’enregistrer la mise à jour.",
+      "Je reproduisais les anomalies signalées par les utilisateurs pour en identifier la cause et vérifier les correctifs. Avant chaque livraison, je testais les nouvelles fonctionnalités et les parcours existants."
+    ]
   }
 ];
 
