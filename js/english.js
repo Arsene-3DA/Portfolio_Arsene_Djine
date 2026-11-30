@@ -7,14 +7,16 @@ Object.assign(profile, {
 });
 const experience = [
   {
-    "when": "Nov 2024 – present · La Vallée-de-la-Gatineau · On-site",
+    "when": "Nov 2024 – present · La Vallée-de-la-Gatineau · On-site · Independent",
     "text": "Substitute Teacher",
     "points": [
-      "Adapt elementary and secondary lessons, explain mathematics and programming through practical examples, and brief classroom teachers on student progress."
+      "I adapt the classroom teacher’s lesson plan to the group’s pace and report what students completed and what needs follow-up.",
+      "I introduce integrals through the area under a curve, then help students calculate and verify their answers.",
+      "Students sort a short list by hand, predict which item moves next and compare their reasoning with the program."
     ]
   },
   {
-    "when": "Nov 2023 – Jan 2026 · Montréal · Remote",
+    "when": "Nov 2023 – Jan 2026 · Montréal · Remote · Freelance",
     "text": "Data Engineering Specialist",
     "points": [
       "Cut daily processing time from roughly five hours to one by moving to ELT in Microsoft Fabric. Integrated SQL Server and SharePoint data for Power BI reporting.",
@@ -41,8 +43,8 @@ const experience = [
     ]
   },
   {
-    "when": "Jun 2020 – May 2023 · Montréal · Remote",
-    "text": "Data Engineering Specialist",
+    "when": "Jun 2020 – May 2023 · Montréal · Remote · Full-time fixed-term contract",
+    "text": "Data Engineering Specialist | Financial data security, quality and lineage",
     "points": [
       "Automated SQL quality checks before financial data pipelines went live. Reconciled source and transformed records used by the security operations centre and documented data lineage for audits."
     ],
@@ -52,21 +54,22 @@ const experience = [
     ]
   },
   {
-    "when": "Jan – May 2020 · Montréal · Remote",
+    "when": "Jan – May 2020 · Montréal · Remote · Internship",
     "text": "Programmer Analyst Intern",
     "points": [
-      "Contributed to Java microservices built with Spring Boot before joining the data engineering team."
+      "During my internship at Desjardins, I helped develop Java microservices using Spring Boot. This sparked my interest in how applications exchange and process data.",
+      "After my internship, I joined the data engineering team at Desjardins. I automated quality checks to compare source and transformed records and detect discrepancies before release."
     ]
   },
   {
-    "when": "Jan – Aug 2019 · Gatineau · On-site",
+    "when": "Jan – Aug 2019 · Gatineau · On-site · Internship",
     "text": "Cloud Administration Intern",
     "points": [
       "Configured site-to-site VPN routing and filtering for Azure. Supported backups, disaster recovery planning and Tier 2/3 troubleshooting for Teams access issues."
     ]
   },
   {
-    "when": "Jan 2015 – Sep 2018 · Switzerland · Remote",
+    "when": "Jan 2015 – Sep 2018 · Switzerland · Remote · Full-time fixed-term contract",
     "text": "Web Application Developer",
     "points": [
       "Built C#/.NET web forms with input validation and wrote SQL queries to retrieve and update records. Reproduced defects and verified fixes before release."
