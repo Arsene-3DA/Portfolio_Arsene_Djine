@@ -90,8 +90,8 @@ export const projects = [
     "ASP.NET Core",
     "PostgreSQL"
   ],
-  "url": "#/cas/finance-connect",
-  "link": "Voir le parcours de la facture"
+  "url": "https://github.com/Arsene-3DA/Finance_connect",
+  "link": "Explorer Finance Connect sur GitHub ↗"
 },
   {
     slug: "shopping-data",
