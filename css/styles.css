@@ -333,11 +333,12 @@ ol li + li { margin-top: 0.45rem; }
 .sommaire p { color: var(--muted); }
 .sommaire { color: inherit; text-decoration: none; }
 .sommaire h3 { color: var(--ivory); }
-.project-cell { min-width: 0; border-top: 1px solid var(--line); padding: 1.5rem 0 0.4rem; }
+.project-cell { display: flex; flex-direction: column; min-width: 0; border-top: 1px solid var(--line); padding: 1.5rem 0 0.4rem; }
 .project-cell h3 { margin-bottom: 0.75rem; }
 .project-cell > p { color: var(--ivory); }
 .project-cell .tools { color: var(--copper); margin-top: 0.85rem; font-size: 0.8125rem; letter-spacing: 0.03em; }
-.project-cell .link { display: inline-block; margin-top: 1rem; }
+.project-cell .link { align-self: flex-start; margin-top: auto; }
+.project-cell .tools { margin-bottom: 1rem; }
 .title-link { color: var(--ivory); }
 .rail { margin: 0; padding: 0 0 0 1.35rem; border-left: 1px solid var(--line); }
 .rail article { position: relative; padding: 0 0 2rem 0.4rem; border: 0; }
