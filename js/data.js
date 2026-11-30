@@ -1,3 +1,4 @@
+import { label } from "./labels.js";
 /** Textes repris de index.html au commit 7710bdd. */
 
 export const profile = {
@@ -226,16 +227,16 @@ export function pageMeta(route) {
   const base = `${profile.name} | ${profile.role}`;
   if (route.view === "cas") {
     const item = route.slug ? getCase(route.slug) : null;
-    return { title: `${item ? item.summaryLabel : "Études de cas"} | ${profile.name}`, description: item?.text || cases[0].text };
+    return { title: `${item ? item.summaryLabel : label("Études de cas")} | ${profile.name}`, description: item?.text || cases[0].text };
   }
   if (route.view === "projet") {
     const item = getProject(route.slug);
-    return { title: `${item ? item.title : "Projets GitHub"} | ${profile.name}`, description: item?.text || projects[0].text };
+    return { title: `${item ? item.title : label("Projets GitHub")} | ${profile.name}`, description: item?.text || projects[0].text };
   }
-  if (route.view === "projets") return { title: `Projets GitHub | ${profile.name}`, description: projects[0].text };
-  if (route.view === "outils") return { title: `Outils | ${profile.name}`, description: toolNetwork.description };
-  if (route.view === "parcours") return { title: `Parcours | ${profile.name}`, description: parcours[1].text };
+  if (route.view === "projets") return { title: `${label("Projets GitHub")} | ${profile.name}`, description: projects[0].text };
+  if (route.view === "outils") return { title: `${label("Outils")} | ${profile.name}`, description: toolNetwork.description };
+  if (route.view === "parcours") return { title: `${label("Parcours")} | ${profile.name}`, description: parcours[1].text };
   if (route.view === "contact") return { title: `Contact | ${profile.name}`, description: `${profile.email}, ${profile.phoneDisplay}` };
-  if (route.view === "introuvable") return { title: `Page introuvable | ${profile.name}`, description: "Cette adresse ne correspond à aucune page du portfolio." };
+  if (route.view === "introuvable") return { title: `${label("Page introuvable")} | ${profile.name}`, description: label("Cette adresse ne correspond à aucune page du portfolio.") };
   return { title: base, description: profile.lead };
 }

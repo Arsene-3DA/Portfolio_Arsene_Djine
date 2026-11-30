@@ -16,6 +16,8 @@ function setNav(id) {
 }
 
 function draw(route) {
+  const switcher = document.querySelector("#language-switch");
+  switcher.hash = location.hash;
   cleanup();
   cleanup = () => {};
   const view = views[route.view] || views.introuvable;

@@ -1,3 +1,4 @@
+import { label } from "../labels.js";
 import { parcours, formation, profile } from "../data.js";
 import { escapeHtml } from "../format.js";
 import { sectionHead } from "../blocks.js";
@@ -17,17 +18,17 @@ function rail(items) {
     ${bullets(item.points)}
     ${(item.groups || []).map(([heading, points]) => `<h4>${escapeHtml(heading)}</h4>${bullets(points)}`).join("")}
     ${item.media ? `<figure><a href="assets/${item.media[0]}.webp"><img loading="lazy" style="max-width:100%;height:auto" src="assets/${item.media[0]}.webp" alt="${escapeHtml(item.media[1])}"></a><figcaption>${escapeHtml(item.media[1])}</figcaption></figure>` : ""}
-    ${item.github ? '<a class="link" href="https://github.com/Arsene-3DA/Data_Projet_Warehouse">Projet personnel sur GitHub · Entrepôt de données CRM et ERP</a>' : ""}
+    ${item.github ? `<a class="link" href="https://github.com/Arsene-3DA/Data_Projet_Warehouse">${label("Projet personnel sur GitHub · Entrepôt de données CRM et ERP")}</a>` : ""}
   </article>`).join("")}</div>`;
 }
 
 export function render() {
   return `<section>
-    ${sectionHead("05", "Parcours professionnel", profile.role)}
+    ${sectionHead("05", label("Parcours professionnel"), profile.role)}
     ${rail(parcours)}
   </section>
   <section>
-    ${sectionHead("06", "Formation et certification")}
+    ${sectionHead("06", label("Formation et certification"))}
     ${rail(diplomas)}
   </section>
   ${certification ? `<section>

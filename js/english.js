@@ -1,0 +1,101 @@
+import { profile, cases, projects, parcours, toolNetwork, skillGroups, formation } from "./data.js";
+
+Object.assign(profile, {
+  role: "Predictive Analytics Consultant | Demand Forecasting | Python, SQL and Fabric",
+  location: "Gatineau, Quebec",
+  lead: "Who can access financial data? How can we verify that a report matches the amounts recorded at source? These questions guide my work, from managing access in Microsoft Fabric to building SQL quality checks."
+});
+const experience = [
+  {
+    "when": "Nov 2024 – present · La Vallée-de-la-Gatineau · On-site",
+    "text": "Substitute Teacher",
+    "points": [
+      "Adapt elementary and secondary lessons, explain mathematics and programming through practical examples, and brief classroom teachers on student progress."
+    ]
+  },
+  {
+    "when": "Nov 2023 – Jan 2026 · Montréal · Remote",
+    "text": "Data Engineering Specialist",
+    "points": [
+      "Cut daily processing time from roughly five hours to one by moving to ELT in Microsoft Fabric. Integrated SQL Server and SharePoint data for Power BI reporting.",
+      "Automated HR approvals with Power Automate and Outlook. Managed permissions through Entra ID groups and queried access logs with KQL in Azure Log Analytics."
+    ],
+    "groups": [
+      [
+        "HR workflow automation",
+        [
+          "Connected SharePoint, Power Automate and Outlook to route employee requests to managers for approval. HR could see pending decisions and track hours worked on site through Power BI.",
+          "Configured SharePoint views for each team and restricted access to HR records using Entra ID groups."
+        ]
+      ],
+      [
+        "Data platform modernization",
+        [
+          "Deployed Spark notebooks and data pipelines, automated infrastructure deployment and documented dependencies for ongoing support."
+        ]
+      ]
+    ],
+    "media": [
+      "architecture-m365-fabric",
+      "Microsoft 365 and Fabric architecture (French illustration): employee requests, manager approval, reporting and access monitoring."
+    ]
+  },
+  {
+    "when": "Jun 2020 – May 2023 · Montréal · Remote",
+    "text": "Data Engineering Specialist",
+    "points": [
+      "Automated SQL quality checks before financial data pipelines went live. Reconciled source and transformed records used by the security operations centre and documented data lineage for audits."
+    ],
+    "media": [
+      "controle-qualite-sql",
+      "SQL quality control (French illustration): 1,000 fictional events reconciled to 998 accepted records and two documented rejections."
+    ]
+  },
+  {
+    "when": "Jan – May 2020 · Montréal · Remote",
+    "text": "Programmer Analyst Intern",
+    "points": [
+      "Contributed to Java microservices built with Spring Boot before joining the data engineering team."
+    ]
+  },
+  {
+    "when": "Jan – Aug 2019 · Gatineau · On-site",
+    "text": "Cloud Administration Intern",
+    "points": [
+      "Configured site-to-site VPN routing and filtering for Azure. Supported backups, disaster recovery planning and Tier 2/3 troubleshooting for Teams access issues."
+    ]
+  },
+  {
+    "when": "Jan 2015 – Sep 2018 · Switzerland · Remote",
+    "text": "Web Application Developer",
+    "points": [
+      "Built C#/.NET web forms with input validation and wrote SQL queries to retrieve and update records. Reproduced defects and verified fixes before release."
+    ]
+  }
+];
+for (const [i, item] of parcours.entries()) Object.assign(item, experience[i]);
+const studies = {
+  "finance-connect": {summaryLabel:"Finance Connect · Designing a shared accounting and tax workspace",text:"I am developing Finance Connect for individuals, self-employed workers and accounting and tax professionals in Canada. Clients will see which documents to submit, while professionals track items awaiting review.",demoTitle:"Workflow under development",steps:["A self-employed client opens a file and receives a tailored document checklist.","The client uploads an invoice. A professional reviews the document and approves the proposed entry or requests a correction.","The client checks the file status and sees which documents are still needed."]},
+  solydd:{summaryLabel:"Solydd · Monitoring access to data",text:"I brought SQL Server and SharePoint data into a Microsoft Fabric lakehouse for Power BI reporting. I managed view permissions through Entra ID groups and queried access logs with KQL.",demoTitle:"KQL example",demoNote:"In this fictional log, two denied reads prompt a review of the Finance group’s permissions."},
+  desjardins:{summaryLabel:"Desjardins · Tracing a reconciliation discrepancy",text:"I automated quality checks, compared source and transformed data before release and documented data lineage for financial audits.",demoTitle:"SQL example",demoNote:"The sample batch contains entries of $60 and $40. The check flags the $5 missing from the reported total."},
+  frequentis:{summaryLabel:"Frequentis · Restoring an interrupted data flow",text:"I configured site-to-site VPN routing and filtering between the local network and Azure. In Tier 2 and 3 support, I compared network tests with sign-in logs to diagnose Teams access issues and contributed to backup and disaster recovery procedures.",demoTitle:"Illustrative scenario",steps:["An alert indicates that the expected 8 a.m. load is missing.","Check the processing log and identify the last complete batch.","Restore the backup in a validation environment and rerun the interrupted batch.","Compare counts and totals against the source, check for duplicates, then resume processing."]}
+};
+for (const c of cases) Object.assign(c, studies[c.slug]);
+const projectCopy = {
+  "shopping-data":["Analyzing retail data with Microsoft Fabric","This workshop combines CSV orders and products, JSON customer reviews and web logs. Silver and Gold notebooks illustrate the lakehouse transformations."],
+  entrepot:["Bringing CRM and ERP data together","This warehouse combines data from two business systems. The Bronze-layer SQL procedure shows how source files are loaded."],
+  fincorp:["Designing a regulatory data lake on GCP","The architecture illustrates a proposed path for OSFI data from Cloud Storage through Bronze, Silver and Gold layers in BigQuery to a dashboard."],
+  films:["Querying a film catalogue with SQL","SQL exercises explore questions such as which film has the lowest replacement cost. The repository includes a Python database connection script."]
+};
+for (const p of projects) {
+  [p.title,p.text] = projectCopy[p.slug];
+  p.link = "Explore " + p.url.split("/").pop() + " on GitHub ↗";
+}
+const skills=["Data and analytics","Security and monitoring","Development and operations","Business applications","AI tools"];
+skillGroups.forEach((g,i)=>{g.title=skills[i];g.items=g.items.replaceAll(" et "," and ");});
+formation[0].title="Bachelor’s degree in Computer Engineering";
+formation[1].title="Software Engineering";
+formation[2].detail="Security Operations Analyst Associate";
+toolNetwork.title="My working environment";
+toolNetwork.description="SQL Server, Python and Power BI for data. GitHub, Docker and Terraform for development and deployment.";
+await import("./app.js");

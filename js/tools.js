@@ -1,3 +1,4 @@
+import { label } from "./labels.js";
 import { toolNetwork } from "./data.js";
 
 export function mountToolNetwork(root) {
@@ -9,7 +10,7 @@ export function mountToolNetwork(root) {
 
   const onClick = () => {
     const paused = host.classList.toggle("paused");
-    button.textContent = paused ? "Reprendre l’animation" : "Mettre l’animation en pause";
+    button.textContent = paused ? label("Reprendre l’animation") : label("Mettre l’animation en pause");
   };
 
   if (button) {
@@ -23,7 +24,11 @@ export function mountToolNetwork(root) {
       return response.text();
     })
     .then((svg) => {
-      if (!cancelled) slot.innerHTML = svg;
+      if (!cancelled) {
+        slot.innerHTML = svg;
+        slot.querySelector("title").textContent = toolNetwork.title;
+        slot.querySelector("desc").textContent = toolNetwork.description;
+      }
     })
     .catch(() => {
       if (!cancelled) slot.innerHTML = `<p>${toolNetwork.description}</p>`;
