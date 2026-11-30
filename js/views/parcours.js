@@ -33,5 +33,9 @@ export function render() {
   </section>
   ${certification ? `<section>
     ${sectionHead("07", certification.title, certification.detail)}
+    <figure>
+      <a href="assets/certification-sc-200.webp"><img loading="lazy" style="max-width:100%;height:auto" src="assets/certification-sc-200.webp" width="797" height="498" alt="${label("Certificat Microsoft SC-200 de Duplex Arsene Djine Dissi")}"></a>
+      <figcaption>${label("Obtenue le 24 avril 2026 · Expire le 24 avril 2027")}</figcaption>
+    </figure>
   </section>` : ""}`;
 }

@@ -1,4 +1,6 @@
 const labels = {
+  "Certificat Microsoft SC-200 de Duplex Arsene Djine Dissi": "Microsoft SC-200 certificate awarded to Duplex Arsene Djine Dissi",
+  "Obtenue le 24 avril 2026 · Expire le 24 avril 2027": "Earned April 24, 2026 · Expires April 24, 2027",
   "Études de cas": "Case studies",
   "Réalisations": "Case studies",
   "Projets": "Projects",
