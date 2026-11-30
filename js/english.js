@@ -106,7 +106,7 @@ const projectCopy = {
 };
 for (const p of projects) {
   [p.title,p.text] = projectCopy[p.slug];
-  p.link = p.slug === "finance-connect" ? "Explore the invoice workflow" : "Explore " + p.url.split("/").pop() + " on GitHub ↗";
+  p.link = p.slug === "finance-connect" ? "Explore Finance Connect on GitHub ↗" : "Explore " + p.url.split("/").pop() + " on GitHub ↗";
 }
 const skills=["Data and analytics","Security and monitoring","Development and operations","Business applications","AI tools"];
 skillGroups.forEach((g,i)=>{g.title=skills[i];g.items=g.items.replaceAll(" et "," and ");});
