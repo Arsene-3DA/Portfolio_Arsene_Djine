@@ -16,17 +16,22 @@ export const profile = {
 
 export const cases = [
   {
-    slug: "finance-connect",
-    summaryLabel: "Finance Connect · Concevoir un espace de suivi comptable et fiscal",
-    tools: ["Next.js", "TypeScript", "ASP.NET Core"],
-    text: "Je conçois Finance Connect, une plateforme en développement pour les particuliers, les travailleurs autonomes et les professionnels de la comptabilité et de la fiscalité au Canada. Je travaille sur un dossier partagé où le client peut savoir quelles pièces fournir et où le professionnel peut suivre les éléments à valider.",
-    demoTitle: "Parcours en cours de conception",
-    steps: [
-      "Un travailleur autonome ouvre son dossier et reçoit une liste de pièces adaptée à sa situation.",
-      "Il dépose une facture. Le professionnel examine la pièce et valide l’écriture comptable proposée ou demande une correction.",
-      "Le client consulte l’état de son dossier et voit les documents qui restent à transmettre."
-    ]
-  },
+  "slug": "finance-connect",
+  "tools": [
+    "Next.js",
+    "ASP.NET Core",
+    "PostgreSQL"
+  ],
+  "summaryLabel": "Finance Connect OS · De la facture au grand livre",
+  "text": "Je développe une plateforme comptable pour les cabinets canadiens. Le prototype local permet de suivre une facture fournisseur en dollars canadiens, du dossier client à son inscription au grand livre. La démonstration utilise des données fictives, hors taxes.",
+  "demoTitle": "Parcours du prototype",
+  "steps": [
+    "Le comptable ouvre un dossier client et y rattache une facture. Chaque cabinet possède ses propres dossiers, utilisateurs et comptes.",
+    "Des règles proposent une écriture en partie double. Après approbation humaine, la base vérifie l’équilibre entre débit et crédit avant la comptabilisation.",
+    "L’onglet Activité indique qui a effectué chaque action et à quel moment. Pour corriger une écriture, un associé peut la contrepasser tout en conservant l’original.",
+    "La mise en relation entre clients et professionnels constitue un chantier distinct du grand livre."
+  ]
+},
   {
     slug: "solydd",
     summaryLabel: "Solydd · Suivre les accès aux données",
@@ -76,6 +81,18 @@ HAVING SUM(e.montant) <> r.total;`
 ];
 
 export const projects = [
+  {
+  "slug": "finance-connect",
+  "title": "Finance Connect OS · De la facture au grand livre",
+  "text": "Je développe une plateforme comptable pour les cabinets canadiens. Le prototype local permet de suivre une facture fournisseur en dollars canadiens, du dossier client à son inscription au grand livre. La démonstration utilise des données fictives, hors taxes.",
+  "tools": [
+    "Next.js",
+    "ASP.NET Core",
+    "PostgreSQL"
+  ],
+  "url": "#/cas/finance-connect",
+  "link": "Voir le parcours de la facture"
+},
   {
     slug: "shopping-data",
     title: "Analyser des données de commerce avec Microsoft Fabric",

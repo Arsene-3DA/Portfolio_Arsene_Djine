@@ -78,13 +78,27 @@ const experience = [
 ];
 for (const [i, item] of parcours.entries()) Object.assign(item, experience[i]);
 const studies = {
-  "finance-connect": {summaryLabel:"Finance Connect · Designing a shared accounting and tax workspace",text:"I am developing Finance Connect for individuals, self-employed workers and accounting and tax professionals in Canada. Clients will see which documents to submit, while professionals track items awaiting review.",demoTitle:"Workflow under development",steps:["A self-employed client opens a file and receives a tailored document checklist.","The client uploads an invoice. A professional reviews the document and approves the proposed entry or requests a correction.","The client checks the file status and sees which documents are still needed."]},
+  "finance-connect": {
+  "summaryLabel": "Finance Connect OS · From supplier invoice to general ledger",
+  "text": "I am developing an accounting platform for Canadian firms. The local prototype tracks a supplier invoice in Canadian dollars from a client file to the general ledger. The demo uses fictional, tax-exclusive amounts.",
+  "demoTitle": "Prototype workflow",
+  "steps": [
+    "An accountant opens a client file and attaches a supplier invoice. Each firm has its own client files, users and chart of accounts.",
+    "Rules propose a double-entry posting. Following human approval, the database checks that debits equal credits before posting.",
+    "The activity log records who acted and when. A partner can reverse a posted entry while preserving the original.",
+    "The marketplace connecting clients with professionals is a separate development track."
+  ]
+},
   solydd:{summaryLabel:"Solydd · Monitoring access to data",text:"I brought SQL Server and SharePoint data into a Microsoft Fabric lakehouse for Power BI reporting. I managed view permissions through Entra ID groups and queried access logs with KQL.",demoTitle:"KQL example",demoNote:"In this fictional log, two denied reads prompt a review of the Finance group’s permissions."},
   desjardins:{summaryLabel:"Desjardins · Tracing a reconciliation discrepancy",text:"I automated quality checks, compared source and transformed data before release and documented data lineage for financial audits.",demoTitle:"SQL example",demoNote:"The sample batch contains entries of $60 and $40. The check flags the $5 missing from the reported total."},
   frequentis:{summaryLabel:"Frequentis · Restoring an interrupted data flow",text:"I configured site-to-site VPN routing and filtering between the local network and Azure. In Tier 2 and 3 support, I compared network tests with sign-in logs to diagnose Teams access issues and contributed to backup and disaster recovery procedures.",demoTitle:"Illustrative scenario",steps:["An alert indicates that the expected 8 a.m. load is missing.","Check the processing log and identify the last complete batch.","Restore the backup in a validation environment and rerun the interrupted batch.","Compare counts and totals against the source, check for duplicates, then resume processing."]}
 };
 for (const c of cases) Object.assign(c, studies[c.slug]);
 const projectCopy = {
+  "finance-connect": [
+  "Finance Connect OS · From supplier invoice to general ledger",
+  "I am developing an accounting platform for Canadian firms. The local prototype tracks a supplier invoice in Canadian dollars from a client file to the general ledger. The demo uses fictional, tax-exclusive amounts."
+],
   "shopping-data":["Analyzing retail data with Microsoft Fabric","This workshop combines CSV orders and products, JSON customer reviews and web logs. Silver and Gold notebooks illustrate the lakehouse transformations."],
   entrepot:["Bringing CRM and ERP data together","This warehouse combines data from two business systems. The Bronze-layer SQL procedure shows how source files are loaded."],
   fincorp:["Designing a regulatory data lake on GCP","The architecture illustrates a proposed path for OSFI data from Cloud Storage through Bronze, Silver and Gold layers in BigQuery to a dashboard."],
@@ -92,7 +106,7 @@ const projectCopy = {
 };
 for (const p of projects) {
   [p.title,p.text] = projectCopy[p.slug];
-  p.link = "Explore " + p.url.split("/").pop() + " on GitHub ↗";
+  p.link = p.slug === "finance-connect" ? "Explore the invoice workflow" : "Explore " + p.url.split("/").pop() + " on GitHub ↗";
 }
 const skills=["Data and analytics","Security and monitoring","Development and operations","Business applications","AI tools"];
 skillGroups.forEach((g,i)=>{g.title=skills[i];g.items=g.items.replaceAll(" et "," and ");});
